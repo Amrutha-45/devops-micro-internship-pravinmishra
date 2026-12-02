@@ -20,9 +20,8 @@ Create a private, team-managed Scrum Space named `DevOps Micro-Internship Websit
 
 #### Screenshot 1 — Space confirmation or Space sidebar showing the Space name and key
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6f8b7a98-71a6-4ac5-b9e7-245339bbd266" />
 
----
 
 # Task 2 — Create Your First Epic from the Backlog
 
@@ -34,9 +33,8 @@ Create the Epic `Polish DMI Website UI & Deploy` to group the website UI and dep
 
 #### Screenshot 2 — Backlog showing the Epic panel enabled and the Epic visible
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8e999677-f816-4874-8bc5-59d0d482718c" />
 
----
 
 # Task 3 — Seed the Product Backlog with Six Stories
 
@@ -48,15 +46,13 @@ Create all six required Stories (S1–S6) under the Epic, assign every Story to 
 
 #### Screenshot 3 — Backlog showing the Epic and all six Stories under it
 
-Add your screenshot here.
+<img width="936" height="855" alt="image" src="https://github.com/user-attachments/assets/0f04d4eb-8b93-415a-b4bb-7a4c3e542f7f" />
 
----
 
 #### Screenshot 4 — One opened Story showing its Story point estimate, acceptance criteria, and label
 
-Add your screenshot here.
+<img width="501" height="866" alt="image" src="https://github.com/user-attachments/assets/73ae76ba-d278-4fce-9dd7-b38c2b7d512e" />
 
----
 
 # Task 4 — Add Sub-tasks to at Least Two Stories
 
@@ -68,15 +64,13 @@ Break down S2 (Primary button color refresh) and S4 (Footer with version and dat
 
 #### Screenshot 5 — S2 showing all four Sub-tasks
 
-Add your screenshot here.
+<img width="946" height="1007" alt="image" src="https://github.com/user-attachments/assets/278d6803-b663-4cc3-87c9-14ef585ad45c" />
 
----
 
 #### Screenshot 6 — S4 showing all four Sub-tasks
 
-Add your screenshot here.
+<img width="951" height="1045" alt="image" src="https://github.com/user-attachments/assets/cf222bbc-2337-4377-86a6-f16ed76605e0" />
 
----
 
 # Task 5 — Tag Stories by Workstream
 
@@ -88,9 +82,8 @@ Apply the `frontend` label to S1, S2, S3, S5, and S6, and the `devops` label to 
 
 #### Screenshot 7 — Backlog or Story details showing labels applied to at least two visible Stories
 
-Add your screenshot here.
+<img width="960" height="981" alt="image" src="https://github.com/user-attachments/assets/7ee53608-b7ea-4810-85d6-493506e019aa" />
 
----
 
 # Task 6 — Create and Start Sprint 1
 
