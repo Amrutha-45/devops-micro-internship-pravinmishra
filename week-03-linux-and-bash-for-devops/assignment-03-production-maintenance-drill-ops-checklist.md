@@ -212,21 +212,18 @@ Simulate a real-world Nginx misconfiguration and recover the service safely.
 
 #### Screenshot 1 — Output of `sudo nginx -t` showing the syntax error (broken config)
 
-Add your screenshot here.
+<img width="803" height="85" alt="image" src="https://github.com/user-attachments/assets/e8651c90-dcb3-4c6d-9143-84fad001ffb1" />
 
----
 
 #### Screenshot 2 — Output of `sudo nginx -t` showing syntax ok (fixed config)
 
-Add your screenshot here.
+<img width="803" height="85" alt="image" src="https://github.com/user-attachments/assets/81306c5a-a2e8-4903-bf38-4b64e786516b" />
 
----
 
 #### Screenshot 3 — Output of `curl -I http://<public-ip>` confirming recovery (200 OK)
 
-Add your screenshot here.
+<img width="680" height="278" alt="image" src="https://github.com/user-attachments/assets/e8a232e7-5e19-4360-ac69-10afa4675899" />
 
----
 
 ### Notes
 
@@ -234,21 +231,15 @@ Answer the following in your own words:
 
 **1. What caused the configuration failure?**
 
-Write your answer here.
-
----
+The configuration failure was caused by adding an invalid directive (invalid_directive;) inside the Nginx server block. Nginx did not recognize this directive, resulting in a syntax error.
 
 **2. How did you fix the issue?**
 
-Write your answer here.
-
----
+I restored the original Nginx configuration from the backup file and ran sudo nginx -t again. The configuration test passed successfully, confirming that the syntax was correct.
 
 **3. How can you avoid this kind of issue in real production systems?**
 
-Write your answer here.
-
----
+To avoid this issue, always take a backup of the existing Nginx configuration before making changes. Test the configuration using sudo nginx -t before applying it. Use proper staging environments, review configuration changes, and maintain a rollback plan to restore the previous working configuration if something goes wrong.
 
 # Task 7 — Web Application Failure Simulation
 
@@ -260,15 +251,13 @@ Simulate missing deployment content and recover the application safely.
 
 #### Screenshot 1 — Output of `curl -I http://<public-ip>` showing failure (non-200 response)
 
-Add your screenshot here.
+<img width="725" height="217" alt="image" src="https://github.com/user-attachments/assets/164c77c6-34f4-4a46-b77e-efe676e8dc41" />
 
----
 
 #### Screenshot 2 — Output of `curl -I http://<public-ip>` confirming recovery (200 OK)
 
-Add your screenshot here.
+<img width="770" height="290" alt="image" src="https://github.com/user-attachments/assets/c8181cc0-9acd-4227-96ca-38ef3f41f334" />
 
----
 
 ### Notes
 
@@ -276,21 +265,15 @@ Answer the following in your own words:
 
 **1. What caused the application to break in this scenario?**
 
-Write your answer here
-
----
+The application broke because the index.html homepage file was temporarily moved from the Nginx web root directory. As a result, Nginx could not find the homepage to serve.
 
 **2. How did you fix the issue and restore the application?**
 
-Write your answer here.
-
----
+I restored the index.html file from its backup to the /var/www/html/ directory. Then I used the curl -I command to verify that the application was working again and returning HTTP 200 OK.
 
 **3. What steps would you take to prevent this kind of issue in real production systems?**
 
-Write your answer here.
-
----
+I would maintain regular backups, verify deployment files before releasing updates, use version control, test the application after deployment, and maintain a rollback plan to restore the previous working version if a deployment fails.
 
 # Task 8 — Security & Reliability Review
 
@@ -304,34 +287,23 @@ Answer the following in your own words:
 
 **1. Why is SSH key-based authentication more secure than sharing passwords?**
 
-Write your answer here.
-
----
+SSH key-based authentication is more secure because it uses a public and private key pair. It reduces the risk of password guessing and unauthorized access. The private key remains with the authorized user.
 
 **2. Why should only required ports be open on a production server?**
 
-Write your answer here.
-
----
+Only required ports should be open to reduce the attack surface and prevent unauthorized access. Closing unnecessary ports improves server security.
 
 **3. Why is it important for Nginx to be enabled on boot?**
 
-Write your answer here.
-
----
+Enabling Nginx on boot ensures that the web server starts automatically whenever the server restarts. This helps maintain website availability without manual intervention.
 
 **4. What are the risks of sharing secrets, keys, or credentials publicly?**
 
-Write your answer here.
-
----
+Sharing secrets, keys, or credentials publicly can allow unauthorized people to access servers, applications, and sensitive data. It may lead to data theft, service disruption, and security breaches.
 
 **5. Why should cloud resources be stopped or terminated when they are no longer needed?**
 
-Write your answer here.
-
----
-
+Unused cloud resources may continue generating charges and can create unnecessary security risks. Stopping or terminating them helps reduce costs and improve security.
 # LinkedIn Post (Required)
 
 ## Evidence
