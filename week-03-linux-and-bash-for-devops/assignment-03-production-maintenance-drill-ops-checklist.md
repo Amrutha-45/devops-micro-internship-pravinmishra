@@ -20,9 +20,8 @@ Verify that the deployed React application is reachable from the browser and con
 
 #### Screenshot 1 — Browser showing the React app with your Full Name visible on the UI
 
-Add your screenshot here.
+<img width="933" height="927" alt="Screenshot 2026-10-14 195340" src="https://github.com/user-attachments/assets/816c6b77-d49c-48ed-af57-7db75918164e" />
 
----
 
 #### Screenshot 2 — Output of `ip a`
 
