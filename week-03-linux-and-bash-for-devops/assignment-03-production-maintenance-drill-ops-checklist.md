@@ -141,27 +141,23 @@ Assess server capacity and detect potential performance or failure risks.
 
 #### Screenshot 1 — Output of `uptime`
 
-Add your screenshot here.
+<img width="850" height="86" alt="image" src="https://github.com/user-attachments/assets/459aabef-be0b-495b-ae02-a52662f6e5b9" />
 
----
 
 #### Screenshot 2 — Output of `free -h`
 
-Add your screenshot here.
+<img width="942" height="175" alt="image" src="https://github.com/user-attachments/assets/7d523aaa-c2d3-4b09-8873-c991c27694ff" />
 
----
 
 #### Screenshot 3 — Output of `df -h`
 
-Add your screenshot here.
+<img width="916" height="468" alt="image" src="https://github.com/user-attachments/assets/2e3692f2-dc34-4a3b-aa88-dd9c286cf896" />
 
----
 
 #### Screenshot 4 — Output of `sudo du -sh /var/* | sort -h`
 
-Add your screenshot here.
+<img width="783" height="380" alt="image" src="https://github.com/user-attachments/assets/ad2f9e2c-3039-4622-a480-aec152e1210b" />
 
----
 
 ### Notes
 
@@ -169,15 +165,11 @@ Answer the following in your own words:
 
 **1. Which resource looks most critical right now? (CPU/load, memory, or disk) Explain why.**
 
-Write your answer here.
-
----
+The most critical resource is the one showing the highest utilization compared with its available capacity. I checked CPU load, memory usage, and disk usage to identify potential resource bottlenecks.
 
 **2. What happens if disk becomes 100% full in a production server?**
 
-Write your answer here.
-
----
+If the disk becomes 100% full, the server may fail to store new files, logs, and application data. Applications may stop working correctly, deployments may fail, and services such as Nginx may experience errors. Regular disk monitoring and log cleanup help prevent this issue
 
 # Task 5 — Configuration & Deployment Verification
 
@@ -189,21 +181,18 @@ Ensure the correct React build is deployed and Nginx is serving it properly.
 
 #### Screenshot 1 — Output of `ls -lah /var/www/html | head -n 20`
 
-Add your screenshot here.
+<img width="787" height="258" alt="image" src="https://github.com/user-attachments/assets/daa990ee-41fe-445d-9135-703b95d719f6" />
 
----
 
 #### Screenshot 2 — Output of `grep -R "Deployed by" -n /var/www/html 2>/dev/null | head`
 
-Add your screenshot here.
+<img width="931" height="125" alt="image" src="https://github.com/user-attachments/assets/ed9a8ebd-ea82-46b3-958a-4e920c7f624d" />
 
----
 
 #### Screenshot 3 — Output of `grep -n "try_files" /etc/nginx/sites-available/default`
 
-Add your screenshot here.
+<img width="938" height="123" alt="image" src="https://github.com/user-attachments/assets/a02e4fc0-d35c-44dd-9401-0da7c2ebb9de" />
 
----
 
 ### Notes
 
@@ -211,9 +200,7 @@ Answer the following in your own words:
 
 **1. How do you confirm that the correct version of the application is deployed?**
 
-Write your answer here.
-
----
+"I verify the deployed application by checking the files inside /var/www/html, confirming the deployment information, and reviewing the Nginx configuration. I also open the application in a browser and check whether the latest changes are visible. This confirms that the correct build is deployed and served by Nginx."
 
 # Task 6 — Nginx Configuration Failure Simulation
 
