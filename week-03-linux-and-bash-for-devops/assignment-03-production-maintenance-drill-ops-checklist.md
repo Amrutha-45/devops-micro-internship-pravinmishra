@@ -312,15 +312,12 @@ Unused cloud resources may continue generating charges and can create unnecessar
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
-
----
+https://lnkd.in/p/dtvYzCzP
 
 #### Screenshot — Published LinkedIn post
 
-Add your screenshot here.
+<img width="715" height="947" alt="image" src="https://github.com/user-attachments/assets/b8852c6a-e6eb-4098-9498-9bd0a057cee7" />
 
----
 
 # Submission Instructions
 
