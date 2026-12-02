@@ -25,21 +25,18 @@ Verify that the deployed React application is reachable from the browser and con
 
 #### Screenshot 2 — Output of `ip a`
 
-Add your screenshot here.
+<img width="926" height="482" alt="image" src="https://github.com/user-attachments/assets/bc7e1da0-7299-4c89-9b71-919958fd5e08" />
 
----
 
 #### Screenshot 3 — Output of `sudo ss -tulpen`
 
-Add your screenshot here.
+<img width="950" height="867" alt="image" src="https://github.com/user-attachments/assets/f3abd280-32a6-4fce-bd5a-9408c9cf86ec" />
 
----
 
 #### Screenshot 4 — Output of `sudo ufw status`
 
-Add your screenshot here.
+<img width="620" height="50" alt="image" src="https://github.com/user-attachments/assets/2cb6b9c9-6796-4783-a855-dc59c0f39558" />
 
----
 
 ### Notes
 
@@ -47,21 +44,15 @@ Answer the following in your own words:
 
 **1. What proves Nginx is listening on 0.0.0.0:80?**
 
-Write your answer here.
-
----
+The sudo ss -tulpen command shows TCP LISTEN on 0.0.0.0:80, with Nginx listed as the process. This confirms that Nginx is listening on port 80 on all IPv4 interfaces
 
 **2. What proves SSH is active on port 22?**
 
-Write your answer here.
-
----
+Port 22 is not shown in my current output. Therefore, I cannot confirm that SSH is listening on port 22 from this check.
 
 **3. Did you find any unexpected open ports? Explain briefly.**
 
-Write your answer here.
-
----
+I found ports 53 and 323 in addition to port 80. Port 53 is used for DNS resolution, and port 323 is associated with time synchronization. These appear to be system services, but their necessity should be verified.
 
 # Task 2 — Service Health & Systemd Validation (Nginx)
 
