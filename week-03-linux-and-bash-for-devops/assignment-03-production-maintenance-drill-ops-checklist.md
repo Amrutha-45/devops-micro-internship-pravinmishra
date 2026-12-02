@@ -99,21 +99,18 @@ Verify real traffic flow and analyze logs to understand system behavior and erro
 
 #### Screenshot 1 — Output of `sudo tail -n 30 /var/log/nginx/access.log`
 
-Add your screenshot here.
+<img width="920" height="120" alt="image" src="https://github.com/user-attachments/assets/1ae80c73-17a0-49a5-b5df-4187db71ffa8" />
 
----
 
 #### Screenshot 2 — Output of `sudo tail -n 30 /var/log/nginx/error.log`
 
-Add your screenshot here.
+<img width="908" height="65" alt="image" src="https://github.com/user-attachments/assets/2b10f7a3-2b6a-4f42-95ec-5f0ac96dcf60" />
 
----
 
 #### Screenshot 3 — Output of `sudo journalctl -u nginx --no-pager -n 50`
 
-Add your screenshot here.
+<img width="917" height="1010" alt="image" src="https://github.com/user-attachments/assets/3316d55f-1a9f-42f9-8eec-ae9c0f372ee3" />
 
----
 
 ### Notes
 
@@ -124,21 +121,15 @@ Answer the following in your own words:
 - If yes, mention 1–2 example error lines from the logs and explain what each one means in simple terms.
 - If no, explain what it means if the error log is empty or shows no recent errors during your check.
 
-Write your answer here.
-
----
+No, I did not find any recent errors in the Nginx error log during my check. The empty output indicates that no error messages were recorded in the checked log entries.
 
 **2. If there were no errors, what does that indicate about the system?**
 
-Write your answer here.
-
----
+It indicates that Nginx is functioning normally during the checked period, with no recorded configuration or request-processing errors.
 
 **3. Based on the access logs, were your curl requests visible in the log entries? What does that prove about traffic flow?**
 
-Write your answer here.
-
----
+Yes, my curl request was visible in the Nginx access log with HTTP status code 200. This proves that the request successfully reached the Nginx server, was processed, and was recorded in the access log.
 
 # Task 4 — System Resource Health Check (Capacity Red Flags)
 
