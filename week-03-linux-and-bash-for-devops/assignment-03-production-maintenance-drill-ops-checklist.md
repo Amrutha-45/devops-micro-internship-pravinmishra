@@ -64,21 +64,18 @@ Verify that Nginx is properly installed, running, enabled at boot, and safely co
 
 #### Screenshot 1 — Output of `systemctl status nginx --no-pager`
 
-Add your screenshot here.
+<img width="912" height="745" alt="image" src="https://github.com/user-attachments/assets/8a4089bd-5f81-4afe-8bc1-7a95a4021e47" />
 
----
 
 #### Screenshot 2 — Output of `sudo nginx -t`
 
-Add your screenshot here.
+<img width="851" height="125" alt="image" src="https://github.com/user-attachments/assets/455b41e6-6d47-4229-9d2e-6fef9abeebdc" />
 
----
 
 #### Screenshot 3 — Output of `sudo ss -lptn '( sport = :80 )'`
 
-Add your screenshot here.
+<img width="950" height="375" alt="image" src="https://github.com/user-attachments/assets/645b6b52-e3c1-4994-a7a7-8adecd6ddaa3" />
 
----
 
 ### Notes
 
@@ -86,15 +83,11 @@ Answer the following in your own words:
 
 **1. What happens if Nginx fails to restart in production?**
 
-Write your answer here.
-
----
+If Nginx fails to restart, the website may become unavailable to users, causing service downtime. I would check the error logs, identify the problem, fix the configuration, and restart the service safely.
 
 **2. What's your basic rollback plan?**
 
-Write your answer here.
-
----
+I would keep a backup of the previous working configuration and application build. If a new deployment fails, I would restore the backup, test the configuration using sudo nginx -t, and restart Nginx to restore the service.
 
 # Task 3 — Logs & Request Trace
 
