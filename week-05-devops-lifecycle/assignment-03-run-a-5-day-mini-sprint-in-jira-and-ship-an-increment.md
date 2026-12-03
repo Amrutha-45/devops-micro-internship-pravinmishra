@@ -20,15 +20,13 @@ Create the footer Story (`Add footer with version and deploy date`, 1 point, `fr
 
 #### Screenshot 1 — Sprint 1 created with the Story inside it
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cc479312-0f3b-4671-aac6-4bab91d565a5" />
 
----
 
 #### Screenshot 2 — Active Sprint board showing the Sprint Goal
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e6caebaf-7108-4458-a275-5f43ed38afe4" />
 
----
 
 # Task 2 — Day 1: Implement the Footer, Commit, and Deploy
 
