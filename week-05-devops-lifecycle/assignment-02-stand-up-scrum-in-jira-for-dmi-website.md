@@ -95,15 +95,13 @@ Create a one-week Sprint, move two or three Stories into it (approximately 3–5
 
 #### Screenshot 8 — Sprint 1 before starting, showing the selected Stories and Story Points
 
-Add your screenshot here.
+<img width="1177" height="650" alt="image" src="https://github.com/user-attachments/assets/ad715672-55b6-4593-9a0e-c91fd172ae54" />
 
----
 
 #### Screenshot 9 — Active Sprint board showing the started Sprint and Sprint Goal
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/09a7ce48-87bc-42f7-9f84-2be77d5f8f54" />
 
----
 
 # Task 7 — Filter Stories, Sub-tasks, and Status
 
@@ -115,15 +113,12 @@ Filter Jira work by the `frontend` and `devops` labels and review Stories with S
 
 #### Screenshot 10 — Filter for label = frontend showing the filtered results
 
-Add your screenshot here.
-
----
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bf6ab316-077b-4f44-9490-d74bf280c1a4" />
 
 #### Screenshot 11 — Filter for label = devops showing the filtered results
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2bba87a5-493b-4278-bbbe-1f2d371c6f88" />
 
----
 
 # Task 8 — Open the Burndown Report
 
@@ -135,9 +130,8 @@ Locate the Burndown Chart for Sprint 1 so it is ready for later progress trackin
 
 #### Screenshot 12 — Burndown Chart page opened for Sprint 1
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e4d92dd8-879a-4df6-9567-0744898e0243" />
 
----
 
 # Submission Instructions
 
