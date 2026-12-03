@@ -38,27 +38,23 @@ Add the required footer text (`Pravin Mishra Portfolio v1.0 — Deployed on <DD 
 
 #### Screenshot 3 — Jira board showing the Day 1 Sub-task in Done
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6762082a-1119-4d79-9822-4f425f67e1ee" />
 
----
 
 #### Screenshot 4 — Successful Git commit output
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5ac0e5c7-7396-464a-9359-e25e968ecb33" />
 
----
 
 #### Screenshot 5 — EC2 browser view showing the complete footer text, with the URL visible
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/65236282-af55-4628-9fcb-379266dfa20e" />
 
----
 
 #### Screenshot 6 — Jira Story comment showing the Day 1 Daily Scrum update
 
-Add your screenshot here.
+<img width="496" height="796" alt="image" src="https://github.com/user-attachments/assets/fa558635-001f-4b4d-9e06-40cc1d154ebd" />
 
----
 
 # Task 3 — Day 2: Make the Deploy Date Dynamic and Document It
 
