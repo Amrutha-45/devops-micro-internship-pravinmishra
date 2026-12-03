@@ -67,26 +67,23 @@ Update the footer so the deployment date is generated automatically (or updated 
 #### Screenshot 7 — Code editor showing the footer and date logic or deployment-time template snippet
 
 Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e0737807-2a3a-4b54-8b1a-847e1dd1dd29" />
 
----
 
 #### Screenshot 8 — EC2 browser view showing the updated footer with the current date
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7ebaf595-3389-4a6c-b644-9fdbe65976e4" />
 
----
 
 #### Screenshot 9 — README snippet documenting the footer and date behavior
 
-Add your screenshot here.
+<img width="1755" height="845" alt="image" src="https://github.com/user-attachments/assets/cd6b5c49-9837-416a-bdd2-846f91b5994d" />
 
----
 
 #### Screenshot 10 — Jira Story comment showing the Day 2 Daily Scrum update
 
-Add your screenshot here.
+<img width="1902" height="901" alt="image" src="https://github.com/user-attachments/assets/b03081d0-ff84-4e49-abfb-8a79a34b89c3" />
 
----
 
 # Task 4 — Day 3: Polish the Footer and Validate Accessibility
 
