@@ -105,9 +105,8 @@ Improve the footer's spacing, contrast, and readability, then validate it at bot
 
 #### Screenshot 13 — Jira Story comment showing the Day 3 Daily Scrum update
 
-Add your screenshot here.
+<img width="455" height="772" alt="image" src="https://github.com/user-attachments/assets/fe4d2a2d-44f7-4792-8dcc-9044b2a0ddca" />
 
----
 
 # Task 5 — Day 4: Change the Homepage Tagline / Call-to-Action
 
@@ -119,9 +118,8 @@ Replace the existing homepage tagline with the required DMI Website call-to-acti
 
 #### Screenshot 14 — EC2 browser view showing "Start your DevOps Journey here" and the clickable "Visit the DMI Website" link
 
-Add your screenshot here.
+<img width="1761" height="916" alt="image" src="https://github.com/user-attachments/assets/29adbac2-9ee0-4f05-9402-8302eedd756d" />
 
----
 
 # Task 6 — Day 5: Demo, Retrospective, and Burndown
 
@@ -133,21 +131,18 @@ Record a two-to-three-minute demo video of the shipped footer, add a retrospecti
 
 #### Screenshot 15 — Burndown Chart for Sprint 1
 
-Add your screenshot here.
+<img width="1895" height="897" alt="image" src="https://github.com/user-attachments/assets/95e2b252-e6e5-4621-be12-1c77b158e4b7" />
 
----
 
 #### Screenshot 16 — Jira retrospective comment
 
-Add your screenshot here.
+<img width="471" height="831" alt="image" src="https://github.com/user-attachments/assets/ded05ebf-80a3-4adf-9756-1edad5221bab" />
 
----
 
 #### Screenshot 17 — Final EC2 browser view showing the complete footer requirement
 
-Add your screenshot here.
+<img width="1761" height="916" alt="Screenshot 2026-12-04 103528" src="https://github.com/user-attachments/assets/9f3b9d42-4024-4f96-a892-809fa74c7665" />
 
----
 
 #### Demo Video URL
 
