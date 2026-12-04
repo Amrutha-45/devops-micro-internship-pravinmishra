@@ -182,15 +182,14 @@ Implement one small UI-only Story from Sprint 1, commit it, deploy it live, and 
 
 #### Screenshot 11 — Git commit output
 
-Add your screenshot here.
+<img width="1292" height="193" alt="image" src="https://github.com/user-attachments/assets/af486611-155e-4365-ad25-3dfd0b656d26" />
 
----
 
 #### Screenshot 12 — Live URL in the browser showing the UI change, with the URL visible
 
-Add your screenshot here.
+<img width="1913" height="940" alt="image" src="https://github.com/user-attachments/assets/e25f3d11-f585-4067-ad00-3db2688a7508" />
 
----
+
 
 # Task 9 — Retro Notes (Scrum Pillar + Value)
 
@@ -202,9 +201,8 @@ Add a retro comment covering what went well, what to improve, one Scrum pillar o
 
 #### Screenshot 13 — Jira retro comment visible
 
-Add your screenshot here.
+<img width="498" height="841" alt="image" src="https://github.com/user-attachments/assets/039b51b6-83e4-47a6-aaad-987a37c8eda5" />
 
----
 
 # Task 10 — LinkedIn Post (Mandatory)
 
@@ -218,15 +216,12 @@ Publish a LinkedIn post about what you delivered, including your live URL, three
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
-
----
+https://lnkd.in/p/df7GCKv3
 
 #### Screenshot 14 — Published LinkedIn post
 
-Add your screenshot here.
+<img width="1592" height="841" alt="image" src="https://github.com/user-attachments/assets/17eb168e-9fef-4868-8e87-9139d62f3563" />
 
----
 
 # Submission Instructions
 
