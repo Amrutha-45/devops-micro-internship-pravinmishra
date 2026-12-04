@@ -148,9 +148,7 @@ Record a two-to-three-minute demo video of the shipped footer, add a retrospecti
 
 Paste your unlisted YouTube or accessible Google Drive demo-video link here:
 
-`Add your URL here`
-
----
+https://drive.google.com/file/d/1x2RHUK4sqLczt9FGV_CoH-NCS9HmmwoV/view?usp=drivesdk
 
 # LinkedIn Post (Required)
 
@@ -164,15 +162,12 @@ Publish a LinkedIn post about your five-day mini-Sprint, including your GitHub r
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
-
----
+https://lnkd.in/p/dnfYcGAW
 
 #### LinkedIn Screenshot 1 — Published LinkedIn post showing the post content and at least one required link or proof image
 
-Add your screenshot here.
+<img width="1877" height="837" alt="image" src="https://github.com/user-attachments/assets/d89b7253-f7d8-4cd3-a8bc-33a8afd2398c" />
 
----
 
 # Submission Instructions
 
