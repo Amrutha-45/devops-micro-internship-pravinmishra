@@ -20,17 +20,21 @@ Choose Team Mode or Solo Mode, and document how each Scrum role (Product Owner, 
 
 #### Screenshot 1 — Jira "Create project" screen, or the project sidebar after creation
 
-Add your screenshot here.
+<img width="1911" height="883" alt="image" src="https://github.com/user-attachments/assets/bc9f9bd1-8b71-47c3-a34f-4d4449c698ed" />
 
----
 
 ### Notes
 
 Write one line for each role: PO (what you prioritized), SM (how you ensured process), Dev Lead (what you built), DevOps Lead (how you shipped).
 
-Write your answer here.
+### Mode: Solo Mode
 
----
+I selected **Solo Mode**, where I performed all four Scrum roles independently to complete the backlog refinement and Sprint 1 activities.
+
+- **Product Owner (PO):** Prioritized the Gotto Job website features based on user value, usability, and importance.
+- **Scrum Master (SM):** Managed the Scrum process, organized backlog refinement, maintained the Sprint timeline, and tracked task progress in Jira.
+- **Development Lead (Dev Lead):** Reviewed the Gotto Job template and handled the planned UI improvements, focusing on text, colors, spacing, labels, and CTAs.
+- **DevOps Lead:** Managed Git version control, tracked development changes, and handled the deployment process to ensure the updated application was accessible.
 
 # Task 2 — Create the Jira Project (Team-managed → Scrum)
 
@@ -42,9 +46,8 @@ Create a Team-managed Scrum project named `Gotto Job – Team <#>` (Team Mode) o
 
 #### Screenshot 2 — Project created page showing the project name and key
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f60cfb67-6b69-4da4-ad92-fc7486f112b2" />
 
----
 
 # Task 3 — Create the Epic
 
@@ -56,9 +59,8 @@ Create the Epic `Improve Gotto Job UI discoverability & trust` to group the UI i
 
 #### Screenshot 3 — Backlog showing the Epic panel with the Epic visible
 
-Add your screenshot here.
+<img width="1912" height="796" alt="image" src="https://github.com/user-attachments/assets/f787b463-905c-41b3-828a-5a9e5bdd0267" />
 
----
 
 # Task 4 — Seed the Product Backlog (6–8 Stories + Fibonacci Points + Ranking)
 
@@ -70,15 +72,13 @@ Create at least six Stories under the Epic, estimate each with 1, 2, or 3 story 
 
 #### Screenshot 4 — Backlog showing the Epic and at least six Stories under it
 
-Add your screenshot here.
+<img width="1898" height="847" alt="image" src="https://github.com/user-attachments/assets/9844ef11-5f45-4dde-8a8f-9547b1c695c8" />
 
----
 
 #### Screenshot 5 — One Story opened showing its Story Points and acceptance criteria filled in
 
-Add your screenshot here.
+<img width="1887" height="891" alt="image" src="https://github.com/user-attachments/assets/1a56d5ae-8a0f-479a-9716-7ef9496f5488" />
 
----
 
 # Task 5 — Planning Poker (Estimate + Debate Notes)
 
@@ -90,17 +90,52 @@ Confirm the Story Points (1, 2, or 3) for each Story and record brief reasoning 
 
 #### Screenshot 6 — Backlog showing Story Points visible, or two or three Stories opened showing their points
 
-Add your screenshot here.
+<img width="1476" height="373" alt="image" src="https://github.com/user-attachments/assets/fbc0fcc7-a2c7-444f-b6ed-d0bad14b0fbd" />
 
----
 
 ### Notes
 
 For each story, explain in one or two lines why it is a 1, 2, or 3 (mention any debate, even in Solo Mode).
 
-Write your answer here.
+### Planning Poker — Estimation & Debate Notes
 
----
+I used the Fibonacci-based Story Point values 1, 2, and 3 to estimate the complexity and effort of each Story. Since I worked in Solo Mode, I considered different possible estimates before finalizing the points.
+
+**1. Improve Homepage Hero Section and CTA Visibility — 3 Points**
+
+The hero section requires improvements to heading, supporting text, CTA visibility, and responsive layout. I considered 2 points initially, but selected 3 because multiple UI elements need attention.
+
+**2. Improve Job Search Bar Visibility — 3 Points**
+
+This involves improving the search bar placement, placeholder text, and button visibility. I selected 3 points because several elements must be reviewed and adjusted.
+
+**3. Enhance Job Cards Readability and Layout — 2 Points**
+
+This requires improving text readability, spacing, and card consistency. I considered it a moderate task and finalized 2 points.
+
+**4. Improve Navigation Menu Labels and Spacing — 2 Points**
+
+This involves updating navigation labels and spacing while maintaining usability across screen sizes. I selected 2 points because the changes are relatively straightforward.
+
+**5. Add Trust Indicators to Homepage — 2 Points**
+
+This requires adding relevant trust information and styling it consistently with the homepage. I selected 2 points because it involves a small but meaningful UI enhancement.
+
+**6. Improve Footer Layout and Readability — 1 Point**
+
+This requires minor improvements to footer spacing, text readability, and link presentation. I selected 1 point because the scope is limited and straightforward.
+
+**Final Estimation Summary:**
+
+- Total Stories: 6
+- 3 Points: 2 Stories
+- 2 Points: 3 Stories
+- 1 Point: 1 Story
+- Total Story Points: 13
+
+**Solo Mode Reflection:**
+
+I evaluated each Story based on its complexity, scope, and expected effort. I considered alternative estimates before finalizing the points, similar to a Planning Poker discussion in a Scrum team.
 
 # Task 6 — Sprint Planning: Create Sprint 1 + Sprint Goal + Scope
 
@@ -112,15 +147,13 @@ Create Sprint 1, move three or four Stories into it (approximately 3–6 points)
 
 #### Screenshot 7 — Sprint 1 with the selected Stories inside it
 
-Add your screenshot here.
+<img width="1521" height="327" alt="image" src="https://github.com/user-attachments/assets/d3600da6-bac0-4a46-84b6-66db3e52c2da" />
 
----
 
 #### Screenshot 8 — One Story showing the Sub-tasks created
 
-Add your screenshot here.
+<img width="492" height="836" alt="image" src="https://github.com/user-attachments/assets/111253e6-932a-444d-ba36-c4fb634c8930" />
 
----
 
 # Task 7 — Reports: Open Burndown Chart
 
@@ -132,9 +165,7 @@ Open the Burndown Chart and confirm it exists for Sprint 1. It is acceptable if 
 
 #### Screenshot 9 — Burndown Chart page opened, even if empty
 
-Add your screenshot here.
-
----
+<img width="397" height="378" alt="image" src="https://github.com/user-attachments/assets/3bf33288-45c8-46f9-a782-d27d32b44319" />
 
 # Task 8 — Ship One Small Increment (Build + Deploy + Proof)
 
@@ -146,9 +177,8 @@ Implement one small UI-only Story from Sprint 1, commit it, deploy it live, and 
 
 #### Screenshot 10 — Jira board showing the Story moved to Done
 
-Add your screenshot here.
+<img width="486" height="776" alt="image" src="https://github.com/user-attachments/assets/64b66700-c508-410d-bba6-2441f66fe943" />
 
----
 
 #### Screenshot 11 — Git commit output
 
