@@ -95,15 +95,13 @@ Improve the footer's spacing, contrast, and readability, then validate it at bot
 
 #### Screenshot 11 — Desktop EC2 view showing the polished footer
 
-Add your screenshot here.
+<img width="1782" height="918" alt="image" src="https://github.com/user-attachments/assets/da5fd70a-255b-4457-972e-006394ae3728" />
 
----
 
 #### Screenshot 12 — Mobile responsive view showing the footer remains readable
 
-Add your screenshot here.
+<img width="941" height="1672" alt="dmi-footer" src="https://github.com/user-attachments/assets/ad50c4e8-5069-425b-83ce-9e7f7164b6d6" />
 
----
 
 #### Screenshot 13 — Jira Story comment showing the Day 3 Daily Scrum update
 
