@@ -20,15 +20,14 @@ Generate an API token from your Atlassian account that the MCP server will use t
 
 #### Screenshot 1 — Jira API token creation confirmation page showing the token name, with the token value not visible
 
-Add your screenshot here.
+<img width="1915" height="783" alt="image" src="https://github.com/user-attachments/assets/555ee17c-b0b2-4274-956e-dae3aa4b78d3" />
+
 
 ### Notes You Must Write (Very Important):
 
 Why does the MCP server need your site URL and account email in addition to the token?
 
-Add your answer here
-
----
+The Jira site URL tells the MCP server which Jira instance to connect to. The account email identifies the Atlassian user, while the API token authenticates that user's identity. All three details are required to establish an authenticated connection between the MCP server and Jira.
 
 # Task 2 — Create .mcp.json at the Project Root
 
@@ -40,15 +39,30 @@ Create or update `.mcp.json` at your project root with a Jira MCP server block, 
 
 #### Screenshot 2 — `.mcp.json` open in VS Code showing the Jira server configuration
 
-Add your screenshot here.
+<img width="1442" height="636" alt="image" src="https://github.com/user-attachments/assets/2604bc98-619e-4704-92e0-99f12f88348a" />
+
 
 ### Notes You Must Write (Very Important):
 
 Compare this jira block to the github block from Week 2 Assignment 5. The GitHub server ran via npx (a Node.js package); this one runs via uvx (a Python package) — what stays exactly the same shape despite that difference, and why doesn't Claude Code care which language a given MCP server is written in?
 
-Add your answer here
+Both GitHub and Jira MCP servers follow the same JSON configuration structure, even though they use different runtimes.
 
----
+The following elements remain the same:
+
+mcpServers: Holds the registered MCP server configurations.
+
+Server name: Identifies each server, such as github or jira.
+
+command: Specifies the command used to launch the MCP server.
+
+args: Specifies the package and arguments required to run the server.
+
+env: Stores environment variables and authentication credentials.
+
+The main difference is that GitHub uses npx to run a Node.js package, whereas Jira uses uvx to run a Python package.
+
+Claude Code does not care which programming language an MCP server is written in because both servers communicate using the Model Context Protocol (MCP). MCP provides a standard communication interface that allows Claude Code to connect with different tools and services regardless of their underlying programming language.
 
 # Task 3 — Add Your Credentials to settings.local.json
 
@@ -60,15 +74,18 @@ Add your Jira site URL, account email, and API token to `.claude/settings.local.
 
 #### Screenshot 3 — `settings.local.json` open in VS Code showing the `env` section, with the actual token value blurred or covered
 
-Add your screenshot here.
+<img width="1006" height="222" alt="image" src="https://github.com/user-attachments/assets/f733e61d-6a49-428a-a536-f74f88f1b29b" />
+
 
 ### Notes You Must Write (Very Important):
 
 Why must JIRA_API_TOKEN live in settings.local.json and never in .mcp.json?
 
-Add your answer here
+The JIRA_API_TOKEN is a sensitive authentication credential. It must be stored in .claude/settings.local.json because this file contains local configuration and is excluded from Git version control through .gitignore.
 
----
+The .mcp.json file contains the MCP server configuration and may be shared or committed to a repository. Storing the actual API token there could expose sensitive credentials to other people.
+
+Therefore, keeping the token in settings.local.json and referencing it through environment variables in .mcp.json improves security and prevents accidental exposure of credentials.
 
 # Task 4 — Verify the Connection with /mcp
 
@@ -80,9 +97,8 @@ Restart Claude Code and confirm the Jira MCP server shows as connected.
 
 #### Screenshot 4 — `/mcp` output showing `jira: connected`
 
-Add your screenshot here.
+<img width="1263" height="676" alt="image" src="https://github.com/user-attachments/assets/bc2dab2f-b12d-40b1-a170-e6998d05f9b1" />
 
----
 
 # Task 5 — Run a Live Query to Prove Real Board Data
 
