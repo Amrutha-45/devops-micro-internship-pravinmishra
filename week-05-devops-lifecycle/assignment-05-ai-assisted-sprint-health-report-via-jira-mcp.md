@@ -110,15 +110,16 @@ Ask Claude to list the issues in your current active sprint through the Jira MCP
 
 #### Screenshot 5 — Claude's response showing the live sprint issue list retrieved via Jira MCP
 
-Add your screenshot here.
+<img width="877" height="627" alt="image" src="https://github.com/user-attachments/assets/36390bb1-a96a-4f3a-9748-f41f5a21ca0d" />
+
 
 ### Notes You Must Write (Very Important):
 
 How did you confirm this was real board data and not something Claude guessed?
 
-Add your answer here
+I confirmed it was real board data by checking the Jira MCP tool execution results. Claude searched for the project "DevOps Micro-Internship Website – Amrutha", identified the project key as DMIWA, retrieved the Agile board, and fetched issues from the active Sprint 1 (Sprint ID: 35) using the Get Sprint Issues tool.
 
----
+The issue keys, summaries, statuses, assignees, story points, and priorities were returned by Jira MCP. I used those live results to prepare the sprint summary instead of asking Claude to generate or assume issue details.
 
 # Task 6 — Build the /sprint-health Skill
 
@@ -130,23 +131,49 @@ Create a `/sprint-health` skill restricted to read-only Jira tools plus `Read`, 
 
 #### Screenshot 6 — `SKILL.md` frontmatter showing `allowed-tools` limited to read-only Jira tools plus `Read`, with `disable-model-invocation: true`
 
-Add your screenshot here.
+<img width="1485" height="446" alt="image" src="https://github.com/user-attachments/assets/4e25aa7d-883a-47f6-bcc0-a16dd7c39685" />
+
 
 #### Screenshot 7 — `/sprint-health` output showing the full triage report against your real sprint
 
-Add your screenshot here.
+<img width="1311" height="655" alt="image" src="https://github.com/user-attachments/assets/b4c252b3-4a82-418d-abdc-524757435353" />
+
 
 ### Notes You Must Write (Very Important):
 
 1. Which Jira MCP tools does this skill's allowed-tools list include, and which mutating tools (create issue, update issue, transition issue, add comment) does it deliberately exclude?
 
-Add your answer here
+The skill's allowed-tools list includes:
+
+mcp__jira__jira_search
+
+mcp__jira__jira_get_issue
+
+mcp__jira__jira_get_sprint
+
+mcp__jira__jira_get_board
+
+Read
+
+These tools allow the skill to search Jira issues, retrieve issue details, view sprint information, inspect boards, and read files.
+
+It deliberately excludes mutating tools such as:
+
+Create Issue
+
+Update Issue
+
+Transition Issue
+
+Add Comment
+
+This ensures the skill can analyze Jira data without making changes to tickets or the board.
 
 2. Why does a Scrum Master need this restriction more than almost any other role in this course?
 
-Add your answer here
+A Scrum Master needs this restriction because their responsibility is to monitor sprint progress, identify blockers, track team performance, and help the team stay on schedule.
 
----
+The sprint-health skill should provide accurate reports without changing issue statuses, estimates, assignments, or comments. Read-only access protects the Jira board as the team's source of truth and prevents accidental changes from affecting sprint tracking and reporting.
 
 # Task 7 — Prove the Skill Never Mutates the Board
 
@@ -158,15 +185,22 @@ Manually update one ticket on your board in the browser (for example, move a sto
 
 #### Screenshot 8 — Second `/sprint-health` run showing the report now reflects your manual board change
 
-Add your screenshot here.
+<img width="702" height="557" alt="image" src="https://github.com/user-attachments/assets/2d9002d3-2650-43ef-acfa-480e8ddbb930" />
+
 
 ### Notes You Must Write (Very Important):
 
 Map this assignment to Gather → Analyze → Human Act → Verify from Week 3 Assignment 6. Which step did you perform manually in the browser, and why must that step stay human?
 
-Add your answer here
+Gather: The AI retrieved live sprint information from Jira using read-only MCP tools, including issues, statuses, story points, and sprint dates.
 
----
+Analyze: The AI analyzed the sprint data to calculate velocity, identify at-risk stories, and find missing estimates or acceptance criteria.
+
+Human Act: I manually changed the status of an issue on the Jira board through the browser. In my test, DMIWA-2 changed from To Do to Done.
+
+Verify: I ran the sprint-health analysis again. The updated report detected the status change and recalculated sprint velocity from 0% to 40%.
+
+The Human Act step must stay human because the Scrum Master is accountable for the Jira board and sprint decisions. The AI should provide information and recommendations, but a human must decide whether an issue should be moved, updated, or completed. This prevents accidental changes and maintains human accountability and control.
 
 # Submission Instructions
 
