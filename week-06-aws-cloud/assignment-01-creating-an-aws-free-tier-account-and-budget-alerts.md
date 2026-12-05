@@ -30,9 +30,8 @@ In the Billing Dashboard, create a monthly Cost Budget with a name, amount, and 
 
 #### Screenshot 1 — AWS Budget setup page showing the budget name, budget amount, and alert thresholds
 
-Add your screenshot here.
+<img width="1551" height="262" alt="image" src="https://github.com/user-attachments/assets/5592b4b2-1661-48a1-b6ca-6c9659a8bc80" />
 
----
 
 ### Notes
 
@@ -40,9 +39,7 @@ Answer the following in your own words:
 
 **1. Why is it important to set up budget alerts when using an AWS account?**
 
-Write your answer here.
-
----
+Setting up budget alerts in an AWS account is important because it helps monitor cloud spending and avoid unexpected charges. Alerts notify us when actual costs reach predefined thresholds such as 50%, 80%, and 100% of the budget. This helps us control expenses, identify high usage early, and manage AWS resources efficiently.
 
 # Submission Instructions
 
