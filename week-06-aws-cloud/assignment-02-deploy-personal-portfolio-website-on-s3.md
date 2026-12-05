@@ -20,9 +20,8 @@ Download or clone the portfolio website template from GitHub and confirm `index.
 
 #### Screenshot 1 — File Explorer or terminal showing the template folder contents with `index.html` visible
 
-Add your screenshot here.
+<img width="793" height="416" alt="image" src="https://github.com/user-attachments/assets/bb0c97b0-4fef-4cd9-8a41-1c42729d176a" />
 
----
 
 # Task 2 — Create an S3 Bucket for Website Hosting
 
@@ -34,9 +33,8 @@ Create a globally unique S3 bucket in your chosen AWS region.
 
 #### Screenshot 2 — S3 bucket created screen showing the bucket name and region
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c0740c84-2129-489e-8075-f081174c8f52" />
 
----
 
 # Task 3 — Upload Website Files to the Bucket
 
@@ -48,9 +46,8 @@ Upload the contents of the template folder (not the folder itself) so `index.htm
 
 #### Screenshot 3 — S3 bucket Objects view showing `index.html` at the top or root level
 
-Add your screenshot here.
+<img width="1907" height="518" alt="image" src="https://github.com/user-attachments/assets/788d9b8f-e3e2-4e36-ab1a-7c96893bc8a5" />
 
----
 
 # Task 4 — Enable Static Website Hosting
 
@@ -62,9 +59,8 @@ Enable S3 Static Website Hosting with `index.html` as the index document and `er
 
 #### Screenshot 4 — Static website hosting enabled screen showing the Website endpoint
 
-Add your screenshot here.
+<img width="1267" height="455" alt="image" src="https://github.com/user-attachments/assets/708ecc02-cba2-47b6-816b-bacd4841ab6b" />
 
----
 
 # Task 5 — Make the Website Public (Bucket Policy + Permissions)
 
@@ -76,9 +72,8 @@ Adjust Block Public Access settings and save a bucket policy that grants public 
 
 #### Screenshot 5 — Bucket policy page showing the policy saved successfully, with the bucket name visible
 
-Add your screenshot here.
+<img width="1347" height="737" alt="image" src="https://github.com/user-attachments/assets/ebc424b7-5c4a-4b67-bca9-44dd1564cad5" />
 
----
 
 # Task 6 — Verify Website Works (Public Endpoint Test)
 
@@ -90,9 +85,8 @@ Load the site through the S3 website endpoint and confirm the homepage, images, 
 
 #### Screenshot 6 — Browser showing the live website with the S3 website endpoint visible in the address bar
 
-Add your screenshot here.
+<img width="1795" height="918" alt="image" src="https://github.com/user-attachments/assets/76e487e0-e171-4fd9-b608-2346db49016e" />
 
----
 
 # Task 7 — (Optional) Update One Small Detail and Re-Upload
 
@@ -104,9 +98,8 @@ Edit a small visible detail, re-upload it to S3, and confirm the change appears 
 
 #### Screenshot 7 (optional) — Before and after views, or a browser view showing the updated text
 
-Add your screenshot here.
+<img width="1777" height="937" alt="image" src="https://github.com/user-attachments/assets/b45685ba-a8dc-4460-b108-dee97e846b9c" />
 
----
 
 # Submission Instructions
 
