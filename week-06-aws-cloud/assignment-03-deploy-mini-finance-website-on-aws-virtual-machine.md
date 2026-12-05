@@ -18,7 +18,7 @@ Launch an Amazon Linux 2 or Ubuntu EC2 instance in a public subnet, and configur
 
 > No screenshot required for this task. Completion is verified through Task 4.
 
----
+
 
 # Task 2 — Connect via SSH and Install a Web Server
 
@@ -28,7 +28,7 @@ Connect to the instance using SSH and install Nginx or Apache.
 
 > No screenshot required for this task. Completion is verified through Task 4.
 
----
+
 
 # Task 3 — Clone and Deploy the Mini Finance Site
 
@@ -38,7 +38,7 @@ Clone the Mini Finance repository (`https://github.com/pravinmishraaws/mini_fina
 
 > No screenshot required for this task. Completion is verified through Task 4.
 
----
+
 
 # Task 4 — Start the Web Server and Verify the Website
 
@@ -52,17 +52,14 @@ Start the web server and confirm the Mini Finance website is accessible through 
 
 Take one screenshot showing the Mini Finance website running in the browser.
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cb563e61-afe8-43ff-98b3-5fff2cbc8f88" />
 
----
 
 #### Public IP URL
 
 Paste the public IP address of your EC2 instance here (e.g. `http://3.91.105.10`):
 
-`Add your URL here`
-
----
+http://3.109.208.250
 
 # Submission Instructions
 
