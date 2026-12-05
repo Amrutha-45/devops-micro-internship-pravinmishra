@@ -20,21 +20,18 @@ Create `epicbook-vpc` (10.0.0.0/16) with a public subnet (10.0.1.0/24) and a pri
 
 #### Screenshot 1 — VPC details showing CIDR 10.0.0.0/16
 
-Add your screenshot here.
+<img width="1591" height="492" alt="image" src="https://github.com/user-attachments/assets/b9855b8f-ed18-437f-bc8b-d485bc10d7cf" />
 
----
 
 #### Screenshot 2 — Subnets list showing both subnets and their CIDRs
 
-Add your screenshot here.
+<img width="1603" height="188" alt="image" src="https://github.com/user-attachments/assets/604e995d-f8e1-4738-8308-e723a2d3e676" />
 
----
 
 #### Screenshot 3 — Route table showing 0.0.0.0/0 → IGW and association with the public subnet
 
-Add your screenshot here.
+<img width="1580" height="662" alt="image" src="https://github.com/user-attachments/assets/0cf98379-b142-4f3e-8b5f-aac26f9c7207" />
 
----
 
 # Task 2 — Create Security Groups (EC2 + RDS) with Least Privilege
 
@@ -46,15 +43,13 @@ Create `epicbook-ec2-sg` (SSH from your IP, HTTP/HTTPS public) and `epicbook-rds
 
 #### Screenshot 4 — EC2 security-group inbound rules showing ports and sources
 
-Add your screenshot here.
+<img width="1611" height="693" alt="image" src="https://github.com/user-attachments/assets/4bdb1051-282f-4372-92e2-96c4c880fc5c" />
 
----
 
 #### Screenshot 5 — RDS security-group inbound rule showing MySQL 3306 allowed from the EC2 security group
 
-Add your screenshot here.
+<img width="1567" height="662" alt="image" src="https://github.com/user-attachments/assets/90966899-b0c0-4df9-9ec9-c344450b05a4" />
 
----
 
 # Task 3 — Launch Ubuntu EC2 in Public Subnet
 
@@ -66,9 +61,8 @@ Launch an Ubuntu 20.04 instance in the public subnet with `epicbook-ec2-sg` atta
 
 #### Screenshot 6 — EC2 instance summary showing the public IPv4 address, subnet, and security group
 
-Add your screenshot here.
+<img width="1867" height="693" alt="image" src="https://github.com/user-attachments/assets/cfac774b-74e8-4f20-bc0d-e393b5a1d4b4" />
 
----
 
 #### Screenshot 7 — Terminal showing a successful SSH login with the `ubuntu@...` prompt
 
